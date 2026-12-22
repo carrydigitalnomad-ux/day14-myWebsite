@@ -1,4 +1,13 @@
-console.log("JS 已經連接上");
-console.log(document.querySelector("#title"));
-document.querySelector("#title").textContent = "Carry的個人網站"
-document.querySelector("#intro").textContent = "我是前端工程師。"
+// 先聲明 const 變數 = 值;
+// const myName = "凱睿";
+// 先用 const，要改才用 let
+// const 大部分的時候
+// let   之後一定會改的值
+let myName = "凱睿";
+console.log("myName:"+myName);
+myName = "Carry";
+console.log("myName:"+myName);
+
+document.querySelector("#nav-name").textContent = myName;
+document.querySelector("#footer-name").textContent = myName;
+document.querySelector("#title").textContent = `這是${myName}的個人網站`;
