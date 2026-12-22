@@ -1,12 +1,101 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>我是XXX</h1>
-    <p>我的網站上線了 !!</p>
-</body>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的個人網站</title>
+    <link rel="icon" href="./images/icon.svg" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- 導覽列：已經做好，今天不用改 -->
+    <nav class="navbar navbar-expand-md bg-white border-bottom sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" id="nav-name" href="#">你的名字</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#siteNav"
+          aria-controls="siteNav"
+          aria-expanded="false"
+          aria-label="打開選單"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="siteNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">首頁</a></li>
+            <li class="nav-item"><a class="nav-link" href="#learning">最近在學</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <!--
+        任務 1：主視覺
+        在下面這個 section 裡放三樣東西：
+        1. 大標題 h1，要加 id="title"
+        2. 一句介紹 p，要加 id="intro"
+        3. 一顆 Bootstrap 按鈕，連到 #learning
+      -->
+      <section id="home" class="container py-5">
+        <h1 id="title" class="h1">我的個人網站</h1>
+        <p id="intro">這是一段簡介</p>
+        <button class="btn btn-primary" type="button">一顆按鈕</button>
+      </section>
+
+      <!--
+        任務 2：三張卡片
+        手機一排一張，電腦一排三張。
+      -->
+      <section id="learning" class="container py-5">
+        <div class="row">
+          <div class="col-12 col-md-4">
+            <div class="card">
+              <div class="card-body">
+                HTML
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card">
+              <div class="card-body">
+                CSS
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4">
+            <div class="card">
+              <div class="card-body">
+                JS
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾：已經做好，今天不用改 -->
+    <footer class="border-top py-4 mt-5">
+      <div class="container text-secondary">
+        © 2026 <span id="footer-name">你的名字</span>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <script src="./js/main.js" defer></script>
+  </body>
 </html>
