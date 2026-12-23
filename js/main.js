@@ -11,3 +11,16 @@ console.log("myName:"+myName);
 document.querySelector("#nav-name").textContent = myName;
 document.querySelector("#footer-name").textContent = myName;
 document.querySelector("#title").textContent = `這是${myName}的個人網站`;
+
+
+// =========================================
+
+const moreBtn = document.querySelector("#more-btn");
+const moreIntro = document.querySelector("#more-intro");
+
+function toggleIntro() {
+    moreIntro.classList.toggle("d-none");
+    console.log(moreIntro);
+}
+
+moreBtn.addEventListener("click", toggleIntro);
